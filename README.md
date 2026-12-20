@@ -114,3 +114,16 @@ Issues and pull requests are welcome. See [CONTRIBUTING.md](CONTRIBUTING.md).
 ## License
 
 [MIT](LICENSE)
+
+## Developer
+
+<p align="center">
+  <a href="https://nileshverma.com/">
+    <img src="https://github.com/TechyNilesh.png" width="110" alt="Nilesh Verma">
+  </a>
+</p>
+
+<p align="center">
+  <b>Nilesh Verma</b><br>
+  <a href="https://nileshverma.com/">nileshverma.com</a> · <a href="https://github.com/TechyNilesh">GitHub @TechyNilesh</a>
+</p>

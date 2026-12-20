@@ -506,7 +506,15 @@ struct SettingsView: View {
                 Image(systemName: "chart.bar.fill").font(.system(size: 9))
                 Text("MacStatix \(appVersion)").fontWeight(.semibold)
                 Text("·")
-                Text("Developed by Nilesh Verma")
+                Text("Developed by")
+                Link(destination: URL(string: "https://nileshverma.com/")!) {
+                    Text("Nilesh Verma").fontWeight(.semibold).underline()
+                }
+                .foregroundStyle(Palette.cpu)
+                .help("Open nileshverma.com")
+                .onHover { inside in
+                    if inside { NSCursor.pointingHand.push() } else { NSCursor.pop() }
+                }
             }
             .font(.system(size: 10.5))
             .foregroundStyle(.secondary)

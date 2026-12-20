@@ -393,6 +393,8 @@ if let index = CommandLine.arguments.firstIndex(of: "--render"), CommandLine.arg
 if let index = CommandLine.arguments.firstIndex(of: "--screenshots"), CommandLine.arguments.count > index + 1 {
     let directory = CommandLine.arguments[index + 1]
     _ = NSApplication.shared
+    // Show the default settings, whatever this Mac's own settings are. Nothing is saved.
+    UserDefaults.standard.setVolatileDomain(defaultSettings, forName: UserDefaults.argumentDomain)
 
     let model = PanelModel()
     let machine = model.machine

@@ -500,7 +500,23 @@ struct SettingsView: View {
                     get: { model.launchAtLogin },
                     set: { model.setLaunchAtLogin($0) }))
             }
+
+            // A short credit line.
+            HStack(spacing: 5) {
+                Image(systemName: "chart.bar.fill").font(.system(size: 9))
+                Text("MacStatix \(appVersion)").fontWeight(.semibold)
+                Text("·")
+                Text("Developed by Nilesh Verma")
+            }
+            .font(.system(size: 10.5))
+            .foregroundStyle(.secondary)
+            .frame(maxWidth: .infinity)
+            .padding(.top, 2)
         }
+    }
+
+    private var appVersion: String {
+        Bundle.main.object(forInfoDictionaryKey: "CFBundleShortVersionString") as? String ?? ""
     }
 
     private func settingRow(_ symbol: String, _ title: String, _ isOn: Binding<Bool>, locked: Bool = false) -> some View {
@@ -534,6 +550,10 @@ struct SettingsView: View {
         } label: {
             VStack(spacing: 6) {
                 Image(nsImage: preview)
+                    .resizable()
+                    .aspectRatio(contentMode: .fit)
+                    .frame(maxWidth: preview.size.width, maxHeight: preview.size.height)
+                    .padding(.horizontal, 7)
                     .frame(maxWidth: .infinity)
                     .frame(height: 40)
                     .background(

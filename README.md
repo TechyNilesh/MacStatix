@@ -4,7 +4,7 @@
 
 <h1 align="center">MacStatix</h1>
 
-<p align="center">A small, native menu bar monitor for macOS: CPU, memory and disk at a glance, with a detail panel one click away.</p>
+<p align="center">A lightweight, native menu bar monitor for macOS that shows CPU, memory and disk at a glance, with a detail panel one click away.</p>
 
 <p align="center">
   <img src="docs/menubar.png" width="570" alt="The three menu bar styles: Icons, Horizontal and Vertical">

@@ -42,7 +42,7 @@ image("icon/icon_1024.png").draw(in: NSRect(x: 48, y: 446, width: 150, height: 1
 draw("MacStatix", size: 68, weight: .bold, alpha: 1, at: CGPoint(x: 68, y: 356))
 draw("A lightweight, native menu bar monitor for macOS.", size: 23, weight: .regular, alpha: 0.78,
      at: CGPoint(x: 70, y: 314))
-draw("CPU, memory, disk, GPU and temperature at a glance.", size: 23, weight: .regular, alpha: 0.78,
+draw("CPU, RAM, disk, GPU and temperature at a glance.", size: 23, weight: .regular, alpha: 0.78,
      at: CGPoint(x: 70, y: 282))
 
 let menubar = image("docs/menubar.png")

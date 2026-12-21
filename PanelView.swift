@@ -366,7 +366,7 @@ struct PanelView: View {
         let memory = model.memory
         let total = Double(memory?.total ?? 1)
         return Card(
-            "Memory", symbol: "memorychip",
+            "RAM", symbol: "memorychip",
             trailing: memory.map { "\(memoryString($0.used)) of \(memoryString($0.total))" } ?? ""
         ) {
             MeterBar(segments: [
@@ -404,7 +404,7 @@ struct PanelView: View {
 
     private var appsCard: some View {
         let largest = Double(model.apps.first?.memory ?? 1)
-        return Card("Top apps by memory", symbol: "square.stack.3d.up", trailing: "") {
+        return Card("Top apps by RAM", symbol: "square.stack.3d.up", trailing: "") {
             if model.apps.isEmpty {
                 Text("Reading…").font(.system(size: 11)).foregroundStyle(.secondary)
             }
@@ -480,7 +480,7 @@ struct SettingsView: View {
             Card("Show in menu bar", symbol: "eye") {
                 settingRow("cpu", "CPU", $showCPU, locked: showCPU && shownCount == 1)
                 settingRow("display", "GPU", $showGPU, locked: showGPU && shownCount == 1)
-                settingRow("memorychip", "Memory", $showRAM, locked: showRAM && shownCount == 1)
+                settingRow("memorychip", "RAM", $showRAM, locked: showRAM && shownCount == 1)
                 settingRow("internaldrive", "Disk", $showDisk, locked: showDisk && shownCount == 1)
                 settingRow("percent", "Hide the % sign (narrower)", $hidePercent)
             }

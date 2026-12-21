@@ -4,7 +4,7 @@
 
 <h1 align="center">MacStatix</h1>
 
-<p align="center">A lightweight, native menu bar monitor for macOS that shows CPU, memory and disk at a glance, with a detail panel one click away.</p>
+<p align="center">A lightweight, native menu bar monitor for macOS that shows CPU, RAM and disk at a glance, with a detail panel one click away.</p>
 
 <p align="center">
   <img src="docs/menubar.png" width="570" alt="The three menu bar styles: Icons, Horizontal and Vertical">
@@ -20,7 +20,7 @@
 
 **In the menu bar**
 
-- CPU, memory and disk usage as percentages. GPU can be added.
+- CPU, RAM and disk usage as percentages. GPU can be added.
 - Three styles: Icons, Horizontal (names above values) and Vertical (stacked lines, the narrowest).
 - A value turns red when it reaches the alert level. The default is 80%, and you can change it.
 
@@ -29,10 +29,10 @@
 - Ring gauges for CPU, GPU, RAM and disk.
 - CPU temperature, battery level and uptime.
 - A bar for every CPU core, with efficiency and performance cores in different colours.
-- Memory split into app, wired and compressed, plus memory pressure and swap.
+- RAM split into app, wired and compressed, plus memory pressure and swap.
 - Free and total disk space.
-- The five apps using the most memory, with their CPU use. Helper processes are counted with their app.
-- Your Mac's model, chip, memory and macOS version.
+- The five apps using the most RAM, with their CPU use. Helper processes are counted with their app.
+- Your Mac's model, chip, RAM and macOS version.
 
 Right-click the menu bar item for a short menu with Quit.
 
@@ -78,13 +78,13 @@ MacStatix is one small AppKit and SwiftUI app with no third-party code.
 | File | What it does |
 |---|---|
 | `main.swift` | The app: menu bar item, timer, panel, and the debug flags |
-| `Sampler.swift` | Reads CPU, memory, disk, GPU, battery and per-app usage from the system |
+| `Sampler.swift` | Reads CPU, RAM, disk, GPU, battery and per-app usage from the system |
 | `MenuBarImage.swift` | Draws the menu bar item in each style |
 | `PanelView.swift` | The panel and its settings, in SwiftUI |
 | `sensors.c` | CPU temperature and the "responsible app" of a process, which have no public Swift API |
 | `icon/make_icon.swift` | Draws the app icon |
 
-It samples CPU and memory every 2 seconds and disk every 30 seconds. The heavier readings (per-core load, temperature, GPU, top apps) are taken only while the panel is open.
+It samples CPU and RAM every 2 seconds and disk every 30 seconds. The heavier readings (per-core load, temperature, GPU, top apps) are taken only while the panel is open.
 
 ### Debug flags
 
